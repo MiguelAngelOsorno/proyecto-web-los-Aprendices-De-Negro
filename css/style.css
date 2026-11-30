@@ -59,7 +59,7 @@ body.tema-relajo {
     box-shadow: 0 8px 20px rgba(78, 52, 46, 0.12);
 }
 
-/* Botones */
+
 .btn-relajo {
     background-color: var(--color-primario);
     color: var(--color-secundario);
@@ -109,3 +109,33 @@ html {
 .seccion-categoria {
     scroll-margin-top: 90px;
 }
+
+#subir:hover
+
+html {
+  scroll-behavior: smooth;
+}
+
+.btn-subir {
+  position: fixed;        
+  bottom: 20px;           
+  right: 20px;           
+  width: 45px;            
+  height: 45px;
+  background-color: var(--color-primario); 
+  color: white;         
+  border-radius: 50%;
+  text-align: center;
+  line-height: 45px;      
+  font-size: 24px;        
+  text-decoration: none; 
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); 
+  z-index: 1000;          
+  transition: background-color 0.3s;
+}
+
+.btn-subir:hover {
+  background-color: var(--color-secundario);
+  border-color: var(--color-primario);
+}
+
