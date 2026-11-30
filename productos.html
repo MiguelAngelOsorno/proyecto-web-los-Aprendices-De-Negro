@@ -3,11 +3,280 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Productos - Granero El Relajo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/kit.css">
-    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    
+<body class="tema-relajo d-flex flex-column min-vh-100">
+    <nav class="navbar navbar-expand-md navbar-dark navbar-relajo sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">☀️ Granero El Relajo</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto gap-md-2">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="productos.html">Productos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-5 superficie-marca text-center">
+        <div class="container">
+            <h1 class="fw-bold titulo-marca">Nuestro Catálogo</h1>
+            <p class="lead texto-suave-marca mb-3">
+                Conoce los productos disponibles en nuestra tienda física. ¡Visítanos y lleva lo que necesites!
+            </p>
+            <span class="badge bg-dark text-warning px-3 py-2 fs-6">
+                Venta exclusiva en punto físico
+            </span>
+        </div>
+    </header>
+
+    <main class="container my-5 flex-grow-1">
+
+        <div class="d-flex flex-wrap justify-content-center gap-2 mb-5" role="group" aria-label="Categorías de productos">
+            <a href="#bebidas" class="btn btn-relajo">Bebidas y Cervezas</a>
+            <a href="#mecato" class="btn btn-outline-relajo">Mecato y Dulces</a>
+            <a href="#abarrotes" class="btn btn-outline-relajo">Abarrotes</a>
+        </div>
+
+        <section id="bebidas" class="mb-5 seccion-categoria" aria-labelledby="titulo-bebidas">
+            <h2 id="titulo-bebidas" class="fw-bold titulo-marca border-bottom border-warning pb-2 mb-4">
+                Bebidas y Cervezas
+            </h2>
+            
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+                <div class="col">
+                    <article class="card h-100 tarjeta-marca border-0">
+                        <img src="https://brandemia.org/sites/default/files/inline/images/ca508576043789.5c64e72442266.jpg" 
+                             class="card-img-top p-3 object-fit-contain" style="height: 200px;"
+                             alt="Botella y lata de Cerveza Águila de 330 mililitros">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="badge bg-dark text-warning">Bebidas</span>
+                                <span class="badge bg-success text-white">Disponible en tienda</span>
+                            </div>
+                            <h3 class="card-title h5 fw-bold titulo-marca">Cerveza Águila 330ml</h3>
+                            <p class="card-text texto-suave-marca small flex-grow-1">
+                                Botella o lata bien fría, ideal para compartir en cualquier momento.
+                            </p>
+                            <div class="mt-3 pt-2 border-top d-flex justify-content-between align-items-center">
+                                <span class="fs-5 fw-bold titulo-marca">$4.000</span>
+                                <small class="texto-suave-marca">Precio unitario</small>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col">
+                    <article class="card h-100 tarjeta-marca border-0">
+                        <img src="https://infonutricional.tomatelavida.com.co/wp-content/uploads/2023/06/MANZANA-POSTOBON-PET-400ML.png" 
+                             class="card-img-top p-3 object-fit-contain" style="height: 200px;"
+                             alt="Botella de Gaseosa Postobón sabor manzana de 400 mililitros">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="badge bg-dark text-warning">Bebidas</span>
+                                <span class="badge bg-success text-white">Disponible en tienda</span>
+                            </div>
+                            <h3 class="card-title h5 fw-bold titulo-marca">Gaseosa Postobón 400ml</h3>
+                            <p class="card-text texto-suave-marca small flex-grow-1">
+                                Refrescante sabor a manzana en presentación personal refrigerada.
+                            </p>
+                            <div class="mt-3 pt-2 border-top d-flex justify-content-between align-items-center">
+                                <span class="fs-5 fw-bold titulo-marca">$3.000</span>
+                                <small class="texto-suave-marca">Precio unitario</small>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col">
+                    <article class="card h-100 tarjeta-marca border-0">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsLYLcJEkk52slEFxveaIpOGIaaNZrDrRfiszBD4Os8Rkqvd9FZXkFw6M8&s=10" 
+                             class="card-img-top p-3 object-fit-contain" style="height: 200px;"
+                             alt="Botella de Agua Cristal sin gas de 600 mililitros">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="badge bg-dark text-warning">Bebidas</span>
+                                <span class="badge bg-success text-white">Disponible en tienda</span>
+                            </div>
+                            <h3 class="card-title h5 fw-bold titulo-marca">Agua Cristal 600ml</h3>
+                            <p class="card-text texto-suave-marca small flex-grow-1">
+                                Agua pura sin gas, disponible al clima o refrigerada.
+                            </p>
+                            <div class="mt-3 pt-2 border-top d-flex justify-content-between align-items-center">
+                                <span class="fs-5 fw-bold titulo-marca">$2.000</span>
+                                <small class="texto-suave-marca">Precio unitario</small>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="mecato" class="mb-5 seccion-categoria" aria-labelledby="titulo-mecato">
+            <h2 id="titulo-mecato" class="fw-bold titulo-marca border-bottom border-warning pb-2 mb-4">
+                Mecato y Dulces
+            </h2>
+            
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+                <div class="col">
+                    <article class="card h-100 tarjeta-marca border-0">
+                        <img src="https://prodcdnmobisoft.oxxodomicilios.com/01HQJM6DFANK2WB80V70R9NRE0.png" 
+                             class="card-img-top p-3 object-fit-contain" style="height: 200px;"
+                             alt="Chocolatina Jet tradicional de leche">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="badge bg-dark text-warning">Mecato y Dulces</span>
+                                <span class="badge bg-success text-white">Disponible en tienda</span>
+                            </div>
+                            <h3 class="card-title h5 fw-bold titulo-marca">Chocolatina Jet</h3>
+                            <p class="card-text texto-suave-marca small flex-grow-1">
+                                Clásico chocolate con leche colombiano con lámina coleccionable.
+                            </p>
+                            <div class="mt-3 pt-2 border-top d-flex justify-content-between align-items-center">
+                                <span class="fs-5 fw-bold titulo-marca">$1.500</span>
+                                <small class="texto-suave-marca">Precio unitario</small>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col">
+                    <article class="card h-100 tarjeta-marca border-0">
+                        <img src="https://i.pinimg.com/736x/c2/75/f5/c275f52149a211ee5c223b6f698e433a.jpg" 
+                             class="card-img-top p-3 object-fit-contain" style="height: 200px;"
+                             alt="Paquete de Doritos sabor a queso">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="badge bg-dark text-warning">Mecato y Dulces</span>
+                                <span class="badge bg-success text-white">Disponible en tienda</span>
+                            </div>
+                            <h3 class="card-title h5 fw-bold titulo-marca">Doritos Mega Queso</h3>
+                            <p class="card-text texto-suave-marca small flex-grow-1">
+                                Pasabocas de maíz crujiente con intenso sabor a queso.
+                            </p>
+                            <div class="mt-3 pt-2 border-top d-flex justify-content-between align-items-center">
+                                <span class="fs-5 fw-bold titulo-marca">$2.500</span>
+                                <small class="texto-suave-marca">Paquete personal</small>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col">
+                    <article class="card h-100 tarjeta-marca border-0">
+                        <img src="https://dulceria.co/wp-content/uploads/2026/07/papa-margarita-con-sabor-a-pollo-de-36-g-300x300.jpg" 
+                             class="card-img-top p-3 object-fit-contain" style="height: 200px;"
+                             alt="Paquete de Papas Margarita sabor a pollo de 36 gramos">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="badge bg-dark text-warning">Mecato y Dulces</span>
+                                <span class="badge bg-dark text-warning">Pocas unidades</span>
+                            </div>
+                            <h3 class="card-title h5 fw-bold titulo-marca">Papas Margarita Pollo 36g</h3>
+                            <p class="card-text texto-suave-marca small flex-grow-1">
+                                Papas fritas tradicionales con el clásico sabor a pollo.
+                            </p>
+                            <div class="mt-3 pt-2 border-top d-flex justify-content-between align-items-center">
+                                <span class="fs-5 fw-bold titulo-marca">$2.800</span>
+                                <small class="texto-suave-marca">Paquete personal</small>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="abarrotes" class="mb-5 seccion-categoria" aria-labelledby="titulo-abarrotes">
+            <h2 id="titulo-abarrotes" class="fw-bold titulo-marca border-bottom border-warning pb-2 mb-4">
+                Abarrotes
+            </h2>
+            
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+                <div class="col">
+                    <article class="card h-100 tarjeta-marca border-0">
+                        <img src="https://jumbocolombiaio.vtexassets.com/arquivos/ids/186320/7702511000018.jpg" 
+                             class="card-img-top p-3 object-fit-contain" style="height: 200px;"
+                             alt="Bolsa de Arroz Diana de 500 gramos">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="badge bg-dark text-warning">Abarrotes</span>
+                                <span class="badge bg-success text-white">Disponible en tienda</span>
+                            </div>
+                            <h3 class="card-title h5 fw-bold titulo-marca">Arroz Diana 500g</h3>
+                            <p class="card-text texto-suave-marca small flex-grow-1">
+                                Arroz blanco tradicional de grano entero por libra.
+                            </p>
+                            <div class="mt-3 pt-2 border-top d-flex justify-content-between align-items-center">
+                                <span class="fs-5 fw-bold titulo-marca">$2.600</span>
+                                <small class="texto-suave-marca">Precio unitario</small>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col">
+                    <article class="card h-100 tarjeta-marca border-0">
+                        <img src="https://supermercadocomunal.com/67522-large_default/aceite-premier-1800-ml.jpg" 
+                             class="card-img-top p-3 object-fit-contain" style="height: 200px;"
+                             alt="Botella de Aceite Premier de 1000 mililitros">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="badge bg-dark text-warning">Abarrotes</span>
+                                <span class="badge bg-success text-white">Disponible en tienda</span>
+                            </div>
+                            <h3 class="card-title h5 fw-bold titulo-marca">Aceite Premier 1000ml</h3>
+                            <p class="card-text texto-suave-marca small flex-grow-1">
+                                Aceite vegetal de girasol ideal para cocinar.
+                            </p>
+                            <div class="mt-3 pt-2 border-top d-flex justify-content-between align-items-center">
+                                <span class="fs-5 fw-bold titulo-marca">$11.500</span>
+                                <small class="texto-suave-marca">Precio unitario</small>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col">
+                    <article class="card h-100 tarjeta-marca border-0">
+                        <img src="https://carulla.vtexassets.com/arquivos/ids/27635721/CAFE-MOLIDO-LAMINADO-483224_b.jpg?v=639307902076000000" 
+                             class="card-img-top p-3 object-fit-contain" style="height: 200px;"
+                             alt="Paquete de Café Sello Rojo de 250 gramos">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="badge bg-dark text-warning">Abarrotes</span>
+                                <span class="badge bg-success text-white">Disponible en tienda</span>
+                            </div>
+                            <h3 class="card-title h5 fw-bold titulo-marca">Café Sello Rojo</h3>
+                            <p class="card-text texto-suave-marca small flex-grow-1">
+                                Café molido tostión media de aroma tradicional.
+                            </p>
+                            <div class="mt-3 pt-2 border-top d-flex justify-content-between align-items-center">
+                                <span class="fs-5 fw-bold titulo-marca">$7.800</span>
+                                <small class="texto-suave-marca">Precio unitario</small>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer-relajo py-3 mt-auto text-center">
+        <div class="container">
+            <p class="mb-0">2026 Granero El Relajo - Calle 104 A #74-41</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
